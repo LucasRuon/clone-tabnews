@@ -1,5 +1,5 @@
 function Home() {
-    return <h1>Home My Brothar</h1>;
+    return <h1>Princesa da minha vida!</h1>;
 }
 
 export default Home;
